@@ -78,7 +78,7 @@ html[data-intro='playing'] .nav:not(:focus-within) {
   transform: scale(0.86);
 }
 
-/* The photo is a full-length mirror selfie, so zoom in to make the avatar a face. */
+/* Square headshot portrait: fill the circular avatar cleanly. */
 .nav__face {
   position: absolute;
   inset: 4px;
@@ -88,13 +88,11 @@ html[data-intro='playing'] .nav:not(:focus-within) {
 }
 
 .nav__face img {
-  position: absolute;
-  left: 50%;
-  top: 0;
-  width: 300%;
-  max-width: none;
-  height: auto;
-  transform: translate(-50%, -7%);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
 }
 
 .nav__ring {

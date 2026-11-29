@@ -1,0 +1,824 @@
+{
+  "site": {
+    "name": "Venkatesh",
+    "role": "Software Engineer · AI/ML Engineer & ServiceNow developer",
+    "email": "venkatesherla21@gmail.com",
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/erlavenkatesh"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/itzv07"
+      },
+      {
+        "label": "LeetCode",
+        "url": "https://leetcode.com/u/ErlaVenkatesh/"
+      }
+    ],
+    "welcome": {
+      "line": "hi, i'm venkatesh. i build java backends, ai systems and web products."
+    },
+    "statement": "I’m Venkatesh Erla, a Software Engineer specializing in Java Spring Boot microservices, AI/ML platforms, React, and ServiceNow (CAD & CSA). I take an idea all the way from architecture to a live product.",
+    "workIntro": "Products built and shipped end to end. Real repositories from my GitHub.",
+    "now": {
+      "label": "Currently open to",
+      "text": "SDE, Java Backend, AI/ML & ServiceNow roles.",
+      "focus": "Java · Spring Boot · AI/ML · ServiceNow"
+    },
+    "engineering": {
+      "headline": "One click. *Everything it wakes up.*",
+      "intro": "Every action runs through the same stack my products are built on: React on the front, Spring Boot & Python AI behind it, and relational data underneath."
+    },
+    "about": {
+      "headline": "Full-stack, from first commit *to live URL.*",
+      "blocks": [
+        {
+          "label": "What I build",
+          "text": "High-concurrency Java Spring Boot microservices, PyTorch & Generative AI platforms, responsive React web apps, and ServiceNow enterprise workflows."
+        },
+        {
+          "label": "How I work",
+          "text": "Ship clean, modular architecture early, benchmark latency, and iterate in public. 7+ hackathon wins and 100+ LeetCode problems solved."
+        },
+        {
+          "label": "What I care about",
+          "text": "Low-latency APIs, tamper-proof data models, and interfaces that feel effortless the moment you touch them."
+        }
+      ]
+    },
+    "contact": {
+      "headline": [
+        "Good ideas deserve",
+        "*to be built.*"
+      ],
+      "note": "Email is the quickest way to reach me."
+    },
+    "hero": {
+      "headline": "I design, build, and ship software.",
+      "sub": "An ATS resume matcher, an attendance platform, a blockchain certificate verifier, a mental health app, and an AI-powered portfolio — each built and pushed to GitHub."
+    },
+    "story": {
+      "projectId": "ats-resume-engine",
+      "idea": "Semantic resume matching that tells candidates what is actually missing.",
+      "chapters": [
+        {
+          "title": "It starts with *an idea.*",
+          "text": "Candidates kept getting filtered out by keyword-only ATS tools without knowing why."
+        },
+        {
+          "title": "I design *how it looks.*",
+          "text": "Clean score breakdowns, missing skill highlights, and instant recruiter feedback."
+        },
+        {
+          "title": "I build what *you never see.*",
+          "text": "Spring Boot & TypeScript APIs paired with PyTorch & Gemini semantic embeddings."
+        },
+        {
+          "title": "I put it *live.*",
+          "text": "Fast, container-ready, and open-source on GitHub."
+        },
+        {
+          "title": "And people *use it.*",
+          "text": "95% match precision across 1,000+ parsed resumes."
+        }
+      ]
+    },
+    "problems": {
+      "headline": "Every product started as *a frustration.*",
+      "intro": "Before the code, there was something broken, slow, or manual. Here’s what each one fixed."
+    }
+  },
+  "github": {
+    "username": "itzv07"
+  },
+  "projects": [
+    {
+      "id": "ats-resume-engine",
+      "contribution": "Engineered the TypeScript & React interface, Java Spring Boot matching API, and semantic embedding pipeline.",
+      "anatomy": [
+        {
+          "id": "interface",
+          "name": "The experience",
+          "text": "Upload a resume, paste a job description, and get an instant semantic match score with missing competencies highlighted.",
+          "evidence": [
+            "Resume Parser",
+            "Skill Gap Analysis",
+            "AI Coach"
+          ]
+        },
+        {
+          "id": "frontend",
+          "name": "Frontend",
+          "text": "React and TypeScript single-page interface for instant, interactive ATS scoring.",
+          "evidence": [
+            "React",
+            "TypeScript",
+            "Tailwind CSS"
+          ]
+        },
+        {
+          "id": "api",
+          "name": "API",
+          "text": "REST endpoints handling PDF/DOCX extraction, vector similarity scoring, and interview prep generation.",
+          "evidence": [
+            "Spring Boot",
+            "REST API",
+            "Gemini API"
+          ]
+        },
+        {
+          "id": "data",
+          "name": "Data",
+          "text": "Structured candidate skill profiles and match history stored relationally.",
+          "evidence": [
+            "MySQL",
+            "PyTorch Embeddings"
+          ]
+        },
+        {
+          "id": "hosting",
+          "name": "Hosting",
+          "text": "Open-source on GitHub and ready for containerized deployment.",
+          "evidence": [
+            "Docker",
+            "GitHub"
+          ]
+        }
+      ],
+      "showcase": {
+        "headline": "ATS Match Precision. Engineered for Your Career.",
+        "text": "Built an intelligent candidate screening and resume matching engine that goes beyond keyword matching using semantic embeddings and Generative AI.",
+        "highlight": "95% semantic match accuracy · 10x faster screening"
+      },
+      "title": "ATS-Resume-Engine",
+      "url": "https://ats-resume-engine.onrender.com/",
+      "liveUrl": "https://ats-resume-engine.onrender.com/",
+      "repoUrl": "https://github.com/itzv07/ATS-Resume-Engine",
+      "featured": true,
+      "lab": false,
+      "status": "live",
+      "category": "AI / ML & TypeScript",
+      "year": 2026,
+      "role": "Full-stack & AI engineering",
+      "tagline": [
+        "ATS Match Precision.",
+        "Semantic skill scoring.",
+        "Engineered for your career."
+      ],
+      "headline": "ATS Match Precision. Engineered for Your Career.",
+      "description": "An intelligent candidate screening platform that parses resumes, computes semantic skill match scores against job descriptions, and highlights missing competencies.",
+      "why": "Keyword-only ATS filters reject strong engineers over phrasing differences.",
+      "whatIBuilt": "A full-stack resume parser, semantic skill matcher, and AI interview prep engine.",
+      "features": [
+        "Automated resume parsing and entity extraction",
+        "Semantic vector match score computation against job descriptions",
+        "Missing skills detection and tailored interview question generation",
+        "TypeScript & React interactive analytics dashboard"
+      ],
+      "technologies": [
+        "TypeScript",
+        "React",
+        "Java",
+        "Spring Boot",
+        "Python",
+        "PyTorch",
+        "Generative AI"
+      ],
+      "dna": {
+        "product": "AI / Career Tech",
+        "stack": "TypeScript / Spring Boot / PyTorch",
+        "focus": "Semantic Search / NLP / UX"
+      },
+      "theme": {
+        "accent": "#FDE047",
+        "bg": "#F8F9F3",
+        "treatment": "directory"
+      },
+      "embed": true,
+      "image": {
+        "src": "/projects/ats-resume-engine/cover.webp",
+        "alt": "ATS-Resume-Engine semantic matching dashboard.",
+        "width": 1440,
+        "height": 900
+      },
+      "gallery": [
+        {
+          "src": "/projects/ats-resume-engine/mobile.webp",
+          "caption": "On a phone",
+          "width": 780,
+          "height": 1688,
+          "alt": "ATS-Resume-Engine: On a phone"
+        }
+      ],
+      "problem": {
+        "search": "why did my resume fail ats screening?",
+        "headline": "Keyword filters miss context.",
+        "visual": "search",
+        "fixed": "Semantic matching scores real capability, shows missing skills, and preps you for the interview."
+      },
+      "video": {
+        "mp4": "/projects/ats-resume-engine/trailer.mp4",
+        "mobile": "/projects/ats-resume-engine/trailer-mobile.mp4",
+        "phone": "/projects/ats-resume-engine/phone.mp4"
+      }
+    },
+    {
+      "id": "attendx",
+      "contribution": "Designed and built the cross-platform Dart/Flutter attendance management platform for fast, reliable check-ins.",
+      "anatomy": [
+        {
+          "id": "interface",
+          "name": "The experience",
+          "text": "One-tap attendance marking, live session status, and clear percentage tracking.",
+          "evidence": [
+            "Quick Check-in",
+            "Live Stats",
+            "History"
+          ]
+        },
+        {
+          "id": "frontend",
+          "name": "Frontend",
+          "text": "Cross-platform Dart & Flutter UI built for speed on mobile and web.",
+          "evidence": [
+            "Dart",
+            "Flutter"
+          ]
+        },
+        {
+          "id": "api",
+          "name": "API",
+          "text": "Real-time attendance sync with duplicate-entry protection.",
+          "evidence": [
+            "REST API",
+            "State Sync"
+          ]
+        },
+        {
+          "id": "data",
+          "name": "Data",
+          "text": "Structured student, course, and session attendance records.",
+          "evidence": [
+            "Relational Store",
+            "Analytics"
+          ]
+        },
+        {
+          "id": "hosting",
+          "name": "Hosting",
+          "text": "Open-source repository on GitHub.",
+          "evidence": [
+            "GitHub"
+          ]
+        }
+      ],
+      "showcase": {
+        "headline": "Attendance tracking without spreadsheets or roll-call delays.",
+        "text": "A dedicated Attendance Management Platform engineered in Dart/Flutter for instant class check-ins, percentage alerts, and clean reporting.",
+        "highlight": "Cross-platform Dart/Flutter · Real-time tracking"
+      },
+      "title": "AttendX",
+      "url": "github.com/itzv07/AttendX",
+      "liveUrl": "https://github.com/itzv07/AttendX",
+      "repoUrl": "https://github.com/itzv07/AttendX",
+      "featured": true,
+      "lab": false,
+      "status": "live",
+      "category": "Mobile & Web Platform",
+      "year": 2026,
+      "role": "Cross-platform engineering",
+      "tagline": [
+        "Fast check-ins.",
+        "Zero paper sheets.",
+        "Built in Dart."
+      ],
+      "headline": "Attendance Management Platform built for speed.",
+      "description": "A cross-platform Attendance Management Platform built with Dart & Flutter for effortless session tracking, live attendance percentages, and instant summaries.",
+      "why": "Manual roll calls and scattered spreadsheets waste class time and introduce errors.",
+      "whatIBuilt": "A responsive Dart/Flutter attendance management app with real-time analytics.",
+      "features": [
+        "One-tap session attendance marking",
+        "Automated attendance percentage calculation & threshold alerts",
+        "Clean student and subject-wise history logs",
+        "Cross-platform Dart/Flutter codebase"
+      ],
+      "technologies": [
+        "Dart",
+        "Flutter",
+        "REST API",
+        "Git",
+        "GitHub"
+      ],
+      "dna": {
+        "product": "EdTech / Productivity",
+        "stack": "Dart / Flutter",
+        "focus": "Speed / Mobile UX / Reliability"
+      },
+      "theme": {
+        "accent": "#10b981",
+        "bg": "#071310",
+        "treatment": "terminal"
+      },
+      "embed": false,
+      "image": {
+        "src": "/projects/attendx/cover.svg",
+        "alt": "AttendX attendance management dashboard.",
+        "width": 1440,
+        "height": 900
+      },
+      "gallery": [
+        {
+          "src": "/projects/attendx/section-1.svg",
+          "caption": "Session Check-in",
+          "alt": "AttendX check-in view.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/attendx/section-2.svg",
+          "caption": "Attendance Analytics",
+          "alt": "AttendX percentage analytics.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/attendx/section-3.svg",
+          "caption": "Subject Logs",
+          "alt": "AttendX subject history.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/attendx/mobile.svg",
+          "caption": "On a phone",
+          "alt": "AttendX mobile view.",
+          "width": 430,
+          "height": 880
+        }
+      ],
+      "problem": {
+        "search": "attendance percentage calculator spreadsheet",
+        "headline": "Manual roll calls waste time.",
+        "visual": "scroll",
+        "fixed": "AttendX tracks every session in one tap and keeps live attendance percentages up to date."
+      }
+    },
+    {
+      "id": "certichain",
+      "contribution": "Architected the Ethereum smart contracts, Java Web3j integration layer, SHA-256 hashing, and Bloom Filter search optimization.",
+      "anatomy": [
+        {
+          "id": "interface",
+          "name": "The experience",
+          "text": "Instantly issue and verify academic or professional certificates against an immutable ledger.",
+          "evidence": [
+            "Issue Cert",
+            "Verify Hash",
+            "Audit Trail"
+          ]
+        },
+        {
+          "id": "frontend",
+          "name": "Frontend",
+          "text": "Clean verification portal for employers and institutions.",
+          "evidence": [
+            "React",
+            "Web3"
+          ]
+        },
+        {
+          "id": "api",
+          "name": "API",
+          "text": "Java Spring Boot & Web3j service bridging off-chain metadata with Ethereum smart contracts.",
+          "evidence": [
+            "Java",
+            "Spring Boot",
+            "Web3j"
+          ]
+        },
+        {
+          "id": "data",
+          "name": "Data",
+          "text": "SHA-256 cryptographic hashes on-chain with Bloom Filter indexing cutting lookup latency by 65%.",
+          "evidence": [
+            "Solidity",
+            "SHA-256",
+            "Bloom Filters",
+            "MySQL"
+          ]
+        },
+        {
+          "id": "hosting",
+          "name": "Hosting",
+          "text": "Open-source on GitHub.",
+          "evidence": [
+            "Ethereum",
+            "GitHub"
+          ]
+        }
+      ],
+      "showcase": {
+        "headline": "Tamper-proof certificate authentication on Ethereum.",
+        "text": "A decentralized certificate authentication system using Solidity smart contracts, SHA-256 hashing, and Bloom Filters to prevent fraud and cut verification latency by 65%.",
+        "highlight": "65% lower latency · Immutable SHA-256 verification"
+      },
+      "title": "CertiChain",
+      "url": "github.com/itzv07/CertiChain",
+      "liveUrl": "https://github.com/itzv07/CertiChain",
+      "repoUrl": "https://github.com/itzv07/CertiChain",
+      "featured": true,
+      "lab": false,
+      "status": "live",
+      "category": "Blockchain & Java Backend",
+      "year": 2026,
+      "role": "Blockchain & backend engineering",
+      "tagline": [
+        "Immutable credentials.",
+        "SHA-256 + Bloom Filters.",
+        "Zero forgery."
+      ],
+      "headline": "Decentralized certificate authentication with 65% faster verification.",
+      "description": "A secure blockchain-based certificate authentication system using Ethereum smart contracts, SHA-256 hashing, and Bloom Filter indexing to prevent fraud and tampering.",
+      "why": "Paper and PDF certificates are easy to forge and slow to verify across institutions.",
+      "whatIBuilt": "Solidity smart contracts, Java Web3j integration, SHA-256 hashing, and Bloom Filter lookup.",
+      "features": [
+        "Ethereum Solidity smart contracts for immutable certificate issuance",
+        "SHA-256 cryptographic document hashing",
+        "Bloom Filter indexing reducing verification latency by 65%",
+        "Java & MySQL hybrid off-chain/on-chain architecture"
+      ],
+      "technologies": [
+        "Ethereum",
+        "Solidity",
+        "Java",
+        "Web3j",
+        "SHA-256",
+        "Bloom Filters",
+        "MySQL"
+      ],
+      "dna": {
+        "product": "Web3 / Security",
+        "stack": "Solidity / Java / MySQL",
+        "focus": "Cryptography / Latency / Integrity"
+      },
+      "theme": {
+        "accent": "#8b5cf6",
+        "bg": "#110d1f",
+        "treatment": "editorial"
+      },
+      "embed": false,
+      "image": {
+        "src": "/projects/certichain/cover.svg",
+        "alt": "CertiChain blockchain certificate verification interface.",
+        "width": 1440,
+        "height": 900
+      },
+      "gallery": [
+        {
+          "src": "/projects/certichain/section-1.svg",
+          "caption": "Smart Contract Issuance",
+          "alt": "CertiChain issuance flow.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/certichain/section-2.svg",
+          "caption": "Bloom Filter Lookup",
+          "alt": "CertiChain fast verification.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/certichain/section-3.svg",
+          "caption": "SHA-256 Audit",
+          "alt": "CertiChain cryptographic proof.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/certichain/mobile.svg",
+          "caption": "On a phone",
+          "alt": "CertiChain mobile verification.",
+          "width": 430,
+          "height": 880
+        }
+      ],
+      "problem": {
+        "search": "how to verify if a degree certificate is fake",
+        "headline": "Manual credential checks take weeks.",
+        "visual": "search",
+        "fixed": "CertiChain verifies SHA-256 certificate hashes against Ethereum in milliseconds."
+      }
+    },
+    {
+      "id": "mental-health",
+      "contribution": "Built the accessible web experience for mental wellness check-ins, guided resources, and supportive workflows.",
+      "anatomy": [
+        {
+          "id": "interface",
+          "name": "The experience",
+          "text": "Calm, distraction-free UI for daily mood check-ins and wellness resources.",
+          "evidence": [
+            "Mood Tracker",
+            "Guided Resources",
+            "Support"
+          ]
+        },
+        {
+          "id": "frontend",
+          "name": "Frontend",
+          "text": "Semantic HTML5, CSS3, and responsive interactive layouts.",
+          "evidence": [
+            "HTML5",
+            "CSS3",
+            "JavaScript"
+          ]
+        },
+        {
+          "id": "api",
+          "name": "API",
+          "text": "Lightweight client-first architecture for instant load times.",
+          "evidence": [
+            "Web Storage",
+            "Fast Load"
+          ]
+        },
+        {
+          "id": "data",
+          "name": "Data",
+          "text": "Privacy-first local check-in state.",
+          "evidence": [
+            "Privacy-First"
+          ]
+        },
+        {
+          "id": "hosting",
+          "name": "Hosting",
+          "text": "Open-source on GitHub.",
+          "evidence": [
+            "GitHub"
+          ]
+        }
+      ],
+      "showcase": {
+        "headline": "A calm, accessible web space for mental wellness.",
+        "text": "Designed and built a clean, empathetic web application focused on mental health awareness, daily check-ins, and accessible self-care resources.",
+        "highlight": "Accessible design · Privacy-first wellness tools"
+      },
+      "title": "Mental_Health",
+      "url": "github.com/itzv07/Mental_Health",
+      "liveUrl": "https://github.com/itzv07/Mental_Health",
+      "repoUrl": "https://github.com/itzv07/Mental_Health",
+      "featured": true,
+      "lab": false,
+      "status": "live",
+      "category": "HealthTech & Web",
+      "year": 2026,
+      "role": "Frontend & UX engineering",
+      "tagline": [
+        "Calm interface.",
+        "Accessible care.",
+        "Built for clarity."
+      ],
+      "headline": "A calm, accessible web platform for mental wellness.",
+      "description": "An accessible web application designed to support mental health awareness, guided self-care exercises, and distraction-free daily mood check-ins.",
+      "why": "Mental health resources online are often cluttered, slow, or overwhelming.",
+      "whatIBuilt": "A fast, calm, responsive web interface for wellness check-ins and support.",
+      "features": [
+        "Distraction-free daily wellness check-in flow",
+        "Curated mental health & mindfulness resources",
+        "Responsive, accessible HTML/CSS layout",
+        "Instant load with zero bloat"
+      ],
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Responsive UI"
+      ],
+      "dna": {
+        "product": "HealthTech / Wellness",
+        "stack": "HTML5 / CSS3 / JavaScript",
+        "focus": "Accessibility / Calm UX"
+      },
+      "theme": {
+        "accent": "#0ea5e9",
+        "bg": "#09151d",
+        "treatment": "poster"
+      },
+      "embed": false,
+      "image": {
+        "src": "/projects/mental-health/cover.svg",
+        "alt": "Mental_Health wellness web app.",
+        "width": 1440,
+        "height": 900
+      },
+      "gallery": [
+        {
+          "src": "/projects/mental-health/section-1.svg",
+          "caption": "Daily Check-in",
+          "alt": "Mental_Health check-in.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/mental-health/section-2.svg",
+          "caption": "Guided Resources",
+          "alt": "Mental_Health resources.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/mental-health/section-3.svg",
+          "caption": "Support Directory",
+          "alt": "Mental_Health support.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/mental-health/mobile.svg",
+          "caption": "On a phone",
+          "alt": "Mental_Health mobile view.",
+          "width": 430,
+          "height": 880
+        }
+      ],
+      "problem": {
+        "search": "simple daily mental health check in web app",
+        "headline": "Wellness sites shouldn’t feel noisy.",
+        "visual": "dms",
+        "fixed": "A calm, fast-loading web space focused on clarity and daily check-ins."
+      }
+    },
+    {
+      "id": "venkatesherla-portfolio",
+      "contribution": "Built the React 19 + Express 5 full-stack portfolio featuring an AI Recruiter Chatbot powered by Google Gemini and automated PDF resume export.",
+      "anatomy": [
+        {
+          "id": "interface",
+          "name": "The experience",
+          "text": "Interactive 11-section engineering showcase with Command Palette (⌘K), Resume Modal, and AI Recruiter chat.",
+          "evidence": [
+            "AI Recruiter",
+            "⌘K Palette",
+            "PDF Resume"
+          ]
+        },
+        {
+          "id": "frontend",
+          "name": "Frontend",
+          "text": "React 19, TypeScript, Tailwind CSS v4, and Web Audio micro-interactions.",
+          "evidence": [
+            "React 19",
+            "TypeScript",
+            "Tailwind CSS"
+          ]
+        },
+        {
+          "id": "api",
+          "name": "API",
+          "text": "Express 5 backend serving /api/recruiter-chat via @google/genai with dynamic fallback.",
+          "evidence": [
+            "Express 5",
+            "Gemini API"
+          ]
+        },
+        {
+          "id": "data",
+          "name": "Data",
+          "text": "Structured portfolio schema for skills, internships, certifications, and LeetCode stats.",
+          "evidence": [
+            "TypeScript Models"
+          ]
+        },
+        {
+          "id": "hosting",
+          "name": "Hosting",
+          "text": "Bundled with Vite + esbuild for Render & GitHub.",
+          "evidence": [
+            "Vite",
+            "esbuild",
+            "GitHub"
+          ]
+        }
+      ],
+      "showcase": {
+        "headline": "An AI-assisted engineering portfolio with live recruiter Q&A.",
+        "text": "Full-stack React 19 + Express 5 portfolio featuring a Gemini-powered AI Recruiter Assistant, printable PDF resume generator, and interactive command palette.",
+        "highlight": "React 19 · Express 5 · Google Gemini AI"
+      },
+      "title": "Portfolio v1",
+      "url": "https://venkatesherla-portfolio.onrender.com/",
+      "liveUrl": "https://venkatesherla-portfolio.onrender.com/",
+      "repoUrl": "https://github.com/itzv07/VenkateshErla-Portfolio",
+      "featured": false,
+      "lab": true,
+      "status": "live",
+      "category": "Full Stack & GenAI",
+      "year": 2026,
+      "role": "Full-stack & GenAI",
+      "tagline": [
+        "AI Recruiter Chatbot.",
+        "Live PDF Resume.",
+        "React 19 + Express 5."
+      ],
+      "headline": "Interactive developer portfolio with an AI Recruiter Assistant.",
+      "description": "Full-stack React 19 + TypeScript + Express 5 portfolio with a Google Gemini AI Recruiter Chatbot, ⌘K Command Palette, and client-side PDF resume generation.",
+      "why": "Static resume pages don’t let recruiters ask targeted questions about your stack.",
+      "whatIBuilt": "A full-stack interactive portfolio with a Gemini-powered recruiter assistant.",
+      "features": [
+        "Gemini AI Recruiter Assistant (/api/recruiter-chat) with contextual fallback",
+        "Printable & downloadable PDF Resume Modal (html2pdf.js)",
+        "Command Palette (⌘K) and Web Audio feedback",
+        "ServiceNow CAD/CSA, Java, and AI/ML showcase"
+      ],
+      "technologies": [
+        "React 19",
+        "TypeScript",
+        "Express 5",
+        "Google Gemini",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "dna": {
+        "product": "Developer Portfolio / GenAI",
+        "stack": "React 19 / Express 5 / Gemini",
+        "focus": "AI Chat / Interactivity / DX"
+      },
+      "theme": {
+        "accent": "#f43f5e",
+        "bg": "#180a0f",
+        "treatment": "terminal"
+      },
+      "embed": true,
+      "image": {
+        "src": "/projects/venkatesherla-portfolio/cover.webp",
+        "alt": "VenkateshErla-Portfolio AI Recruiter interface.",
+        "width": 1440,
+        "height": 900
+      },
+      "gallery": [
+        {
+          "src": "/projects/venkatesherla-portfolio/section-1.webp",
+          "caption": "About Me",
+          "width": 1440,
+          "height": 900,
+          "alt": "Portfolio v1: About Me"
+        },
+        {
+          "src": "/projects/venkatesherla-portfolio/section-2.webp",
+          "caption": "Here's how I turn ideas into real-world applications",
+          "width": 1440,
+          "height": 900,
+          "alt": "Portfolio v1: Here's how I turn ideas into real-world applications"
+        },
+        {
+          "src": "/projects/venkatesherla-portfolio/section-3.webp",
+          "caption": "Skills & Expertise",
+          "width": 1440,
+          "height": 900,
+          "alt": "Portfolio v1: Skills & Expertise"
+        },
+        {
+          "src": "/projects/venkatesherla-portfolio/mobile.webp",
+          "caption": "On a phone",
+          "width": 780,
+          "height": 1688,
+          "alt": "Portfolio v1: On a phone"
+        }
+      ],
+      "problem": {
+        "search": "does this candidate know spring boot and servicenow?",
+        "headline": "Recruiters shouldn’t have to hunt for answers.",
+        "visual": "dms",
+        "fixed": "An AI Recruiter Assistant answers technical and experience questions on the spot."
+      },
+      "video": {
+        "mp4": "/projects/venkatesherla-portfolio/trailer.mp4",
+        "mobile": "/projects/venkatesherla-portfolio/trailer-mobile.mp4",
+        "phone": "/projects/venkatesherla-portfolio/phone.mp4"
+      }
+    }
+  ],
+  "studio": {
+    "kicker": "Engineering & Studio",
+    "headline": "I build your product. *Then I ship it.*",
+    "intro": "From Java Spring Boot APIs and PyTorch models to interactive frontends and launch assets — built end to end.",
+    "proof": [
+      {
+        "n": "18+",
+        "label": "Projects built"
+      },
+      {
+        "n": "7+",
+        "label": "Hackathon wins"
+      },
+      {
+        "n": "2x",
+        "label": "ServiceNow certified"
+      }
+    ]
+  }
+}

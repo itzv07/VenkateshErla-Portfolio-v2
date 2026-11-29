@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Venkatesh Erla — Software Engineer · Java, AI/ML &amp; ServiceNow</title>
+    <meta name="description" content="Venkatesh Erla is a Software Engineer in Hyderabad, India specializing in Java Spring Boot microservices, AI/ML platforms, React, and ServiceNow (CAD &amp; CSA)." />
+    <meta name="theme-color" content="#ece6db" />
+    <script>
+      // Light by default. Dark only if the visitor switched to it before.
+      var dark = false
+      try { dark = localStorage.getItem('theme') === 'dark' } catch {}
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      if (dark) document.querySelector('meta[name="theme-color"]').setAttribute('content', '#111417')
+    </script>
+
+    <!-- Link previews (WhatsApp, LinkedIn, X, Slack). __SITE_URL__ is filled in at build time, see vite.config.js. -->
+    <link rel="canonical" href="__SITE_URL__/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Venkatesh Erla" />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:title" content="Venkatesh Erla — Software Engineer · Java, AI/ML &amp; ServiceNow" />
+    <meta property="og:description" content="I engineer Java Spring Boot microservices, AI/ML platforms, and ServiceNow enterprise workflows." />
+    <meta property="og:image" content="__SITE_URL__/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Venkatesh Erla's portfolio: I design, build and ship software products." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Venkatesh Erla — Software Engineer · Java, AI/ML &amp; ServiceNow" />
+    <meta name="twitter:description" content="I engineer Java Spring Boot microservices, AI/ML platforms, and ServiceNow enterprise workflows." />
+    <meta name="twitter:image" content="__SITE_URL__/og.jpg" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Sans:wght@400..700&family=Caveat:wght@500..700&family=Inter+Tight:wght@100..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This portfolio needs JavaScript for its interactive parts. Email works without it.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

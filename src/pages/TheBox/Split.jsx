@@ -1,49 +1,45 @@
 /*
-  How one bill turns into three payments. Each line on the bill goes to the business that owns it,
-  and the host's commission comes off the two guest brands and goes back to the bar. The figures are
-  examples and labelled that way. On a phone it reads top to bottom, and each account says where its
-  money came from, so you don't need to see the lines.
+  How a single certificate verification request flows through CertiChain:
+  SHA-256 hash generation -> Bloom Filter O(1) bit-array check -> Ethereum Smart Contract lookup.
 */
-const RATE = 0.1
-const naira = (n) => `₦${n.toLocaleString('en-NG')}`
-
-const LINES = [
-  { item: 'Mojito', price: 8000, to: 'tilts' },
-  { item: 'Beer', price: 3000, to: 'bar' },
-  { item: 'Goat Meat Asun', price: 9000, to: 'kitchen' },
+const STAGES = [
+  { label: 'SHA-256 Hash', metric: '256-bit', to: 'bloom' },
+  { label: 'Bloom Filter', metric: '8.38M bits', to: 'contract' },
+  { label: 'On-Chain Verify', metric: '182 bytes', to: 'result' },
 ]
-const cut = (p) => Math.round(p * RATE)
-const commission = LINES.filter((l) => l.to !== 'bar').reduce((s, l) => s + cut(l.price), 0)
-const total = LINES.reduce((s, l) => s + l.price, 0)
 
-const ACCOUNTS = {
-  tilts: { name: 'TILTS&SIP', what: 'Cocktail brand' },
-  bar: { name: 'The bar', what: 'TheBox, the host' },
-  kitchen: { name: 'The kitchen', what: 'Kitchen' },
+const NODES = {
+  bloom: { name: 'Bloom Filter Index', what: '1 MB bit array · FN = (CH) mod TI' },
+  contract: { name: 'Ethereum Smart Contract', what: 'Sepolia · AddCertificate & Vote()' },
+  result: { name: 'Validator Consensus', what: '100% trusted issuer approval' },
 }
 
-const received = (l) => (l.to === 'bar' ? l.price + commission : l.price - cut(l.price))
-const fromText = (l) => (l.to === 'bar' ? `${l.item} ${naira(l.price)} + ${naira(commission)} commission` : `${l.item} ${naira(l.price)} − ${naira(cut(l.price))} to the host`)
+const DESC = {
+  bloom: 'Rejects forged or unregistered hashes immediately · <0.1% false positive rate',
+  contract: 'Confirms immutable hash + issuer validity on-chain · 0 medium/high Slither issues',
+  result: 'Returns tamper-proof VALID / INVALID status · >60% faster lookup time',
+}
 
 export default function Split() {
-  const summary = `One bill of ${naira(total)} paid once. ${LINES.map((l) => `${ACCOUNTS[l.to].name} receives ${naira(received(l))}: ${fromText(l)}.`).join(' ')}`
+  const summary =
+    'CertiChain verification pipeline: SHA-256 hash -> Bloom Filter (8.38M bits) -> Ethereum Smart Contract -> Trusted VALID or INVALID result.'
   return (
     <figure className="sp">
       <div className="sp__grid" role="img" aria-label={summary}>
         <div className="sp__bill" aria-hidden="true">
           <p className="sp__head">
-            <span>Table 7 · one bill</span>
-            <span>Paid once</span>
+            <span>CertiChain · Pipeline</span>
+            <span>End-to-End</span>
           </p>
-          {LINES.map((l) => (
-            <p key={l.item} className="sp__line">
-              <span>{l.item}</span>
-              <b>{naira(l.price)}</b>
+          {STAGES.map((s) => (
+            <p key={s.label} className="sp__line">
+              <span>{s.label}</span>
+              <b>{s.metric}</b>
             </p>
           ))}
           <p className="sp__total">
-            <span>Total</span>
-            <b>{naira(total)}</b>
+            <span>Invalid Lookup</span>
+            <b>65% Faster</b>
           </p>
         </div>
 
@@ -55,28 +51,28 @@ export default function Split() {
           <path className="sp__fee" d="M38 250 C 70 250, 74 150, 100 150" />
         </svg>
         <span className="sp__tag sp__tag--top" aria-hidden="true">
-          −{naira(cut(LINES[0].price))}
+          O(1) check
         </span>
         <span className="sp__tag sp__tag--bottom" aria-hidden="true">
-          −{naira(cut(LINES[2].price))}
+          100% votes
         </span>
         <span className="sp__down" aria-hidden="true">
-          splits into
+          routes to
         </span>
 
-        {LINES.map((l, i) => (
-          <div key={l.to} className={`sp__acct${l.to === 'bar' ? ' is-host' : ''}`} style={{ gridRow: i + 1 }} aria-hidden="true">
+        {STAGES.map((s, i) => (
+          <div key={s.to} className={`sp__acct${s.to === 'contract' ? ' is-host' : ''}`} style={{ gridRow: i + 1 }} aria-hidden="true">
             <p className="sp__name">
-              {ACCOUNTS[l.to].name}
-              <small>{ACCOUNTS[l.to].what}</small>
+              {NODES[s.to].name}
+              <small>{NODES[s.to].what}</small>
             </p>
-            <b className="sp__amount">{naira(received(l))}</b>
-            <p className="sp__from">{fromText(l)}</p>
+            <b className="sp__amount">{s.metric}</b>
+            <p className="sp__from">{DESC[s.to]}</p>
           </div>
         ))}
       </div>
       <figcaption className="sp__cap">
-        Example prices and a 10% commission, to show the shape of it. Three businesses, three bank accounts, one checkout.<span className="sp__dash"> The dashed lines are the host’s commission.</span>
+        SHA-256 hashing + Bloom Filter pre-screening + Ethereum smart contract verification.<span className="sp__dash"> Dashed lines show consensus and O(1) filtering paths.</span>
       </figcaption>
     </figure>
   )

@@ -3,32 +3,37 @@ import { Link } from '../../router'
 import { scrollToY } from '../../lib/smooth'
 import { site } from '../../data/site'
 import { Reveal } from '../../components/Motion/Reveal'
-import LiteVideo from './LiteVideo'
 import Split from './Split'
 import './TheBox.css'
 
 /*
-  A studio case study: TheBox Lounge. Starts with the proof (a real order, filmed), then the story in
-  short sections, with the split diagram given space in the middle.
+  End-to-end case study: CertiChain — A Faster, Integrated, and Trusted Certificate Authentication
+  and Issuer Validation System Based on Blockchain.
 */
 export const THEBOX = {
-  path: '/studio/thebox-lounge',
-  title: 'TheBox Lounge',
-  headline: 'Every naira has a name on it.',
-  hook: 'A guest would pay ₦50,000 and only ₦30,000 reached the books. The owner couldn’t see where the rest went.',
-  engine: '9BbEXOC8SAM',
+  path: '/studio/certichain',
+  title: 'CertiChain',
+  headline: 'Tamper-proof credentials, verified in milliseconds.',
+  hook: 'Manual degree verification is slow, centralized, and vulnerable to forgery. We built an integrated Ethereum + SHA-256 + Bloom Filter platform that validates both the certificate and its issuing institution.',
 }
 
-const TAGS = ['React', 'Node.js', 'Express', 'PostgreSQL', 'Paystack Split Payments', 'Puppeteer', 'Python', 'FFmpeg']
-const CHANNEL = 'https://www.youtube.com/@ak_stan001'
+const TAGS = ['Java', 'Ethereum', 'Solidity', 'Web3.js', 'SHA-256', 'Bloom Filter', 'MySQL', 'Slither']
+const REPO = 'https://github.com/itzv07/CertiChain'
+
+const ROLES = [
+  ['Validator Nodes.', 'A consortium of trusted institutions that maintains the network and casts votes to approve or revoke new certificate issuers—preventing rogue authorities from entering.'],
+  ['Certificate Issuer.', 'Universities and institutions approved by 100% validator consensus. Each issued document is hashed with SHA-256 and digitally signed with RSA before on-chain storage.'],
+  ['Certificate Holder.', 'Students and graduates who receive tamper-proof credentials, decrypt signed hashes with their private key, and share reference keys directly with employers.'],
+  ['Client / Verifier.', 'Employers, HR teams, and agencies who upload a certificate or hash to receive an instant VALID or INVALID verdict without contacting the university manually.'],
+]
 
 const BUILT = [
-  ['One menu for three businesses.', 'Guests scan the QR code on their table and order from all three at once.'],
-  ['One payment that splits itself,', 'as above. Nothing passes through a staff member, and nobody does sums at closing time.'],
-  ['Cash that can’t wander off.', 'A cash or POS payment only counts when the guest’s code and the waiter’s PIN match. At the end of the night, the owner’s dashboard shows what the host owes each business from cash, after commission.'],
-  ['Bank details nobody can quietly swap.', 'When a business is added, its account name is checked with the bank before any money can go there. Every change to where a business gets paid is logged on the owner’s dashboard.'],
-  ['A live screen for every counter.', 'Orders land at the bar, the cocktail counter and the kitchen as they’re placed. Guests can follow their order, message the bar or call a waiter with one tap.'],
-  ['The whole night from anywhere.', 'The owner sees every sale and every waiter, down to the missing bottle, with a phone alert when something looks off.'],
+  ['SHA-256 + RSA privacy-preserving storage.', 'Only a 256-bit (32-byte) cryptographic hash is stored on Ethereum, keeping total transaction size to 182 bytes while ensuring raw student data stays private off-chain.'],
+  ['Bloom Filter search optimization.', 'A 1 MB bit array (8,388,608 indexes, FN = CH mod TI) screens hashes in O(1) time—cutting invalid certificate lookup latency by over 60–65% with <0.1% false positives.'],
+  ['Decentralized issuer voting.', 'Smart contract functions (AddCertificate, VerifyCertificate, NewInstitute, Vote) enforce 100% trusted validator approval before any new institution can issue valid records.'],
+  ['Defective certificate correction.', 'Because blockchain records are immutable, wrongly issued certificates are added to an on-chain invalidation registry while the corrected SHA-256 hash is re-issued cleanly.'],
+  ['Slither-audited security.', 'Static analysis on the Solidity smart contract confirmed 0 medium or high-severity vulnerabilities, alongside resilience against 51% and Sybil attacks.'],
+  ['Full-stack Java + MySQL + Web3 portal.', 'Built end-to-end dashboards for Admin, Institution, Student, and Company/Verifier roles using Java, JSP, JDBC, MySQL, and Web3.js.'],
 ]
 
 function Part({ id, title, children }) {
@@ -60,29 +65,37 @@ export default function TheBox() {
       <header className="tb__head">
         <p className="g-meta label">
           <span className="g-square" aria-hidden="true" />
-          Case study — {THEBOX.title}, Lagos
+          Case study — {THEBOX.title} · B.Tech Capstone (PBR VITS, 2026)
         </p>
         <h1 className="tb__title">{THEBOX.headline}</h1>
         <p className="tb__hook">{THEBOX.hook}</p>
       </header>
 
       <figure className="tb__lead">
-        <LiteVideo id={THEBOX.engine} title="The Engine: one real order at TheBox Lounge, from the guest’s phone to the bar screen" />
+        <div className="lite" style={{ background: '#07090d' }}>
+          <video
+            src="/projects/certichain/case-study.mp4"
+            poster="/projects/certichain/architecture.jpg"
+            controls
+            playsInline
+            preload="metadata"
+            style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block' }}
+          />
+        </div>
         <figcaption className="tb__cap">
-          <b>The Engine.</b> One real order, filmed live. The guest’s phone and the bar screen side by side, from tap to table. Made for the owners.
+          <b>CertiChain Complete Case Study.</b> Full end-to-end walkthrough of the Blockchain Certificate Authentication &amp; Issuer Validation System—from architecture and smart contracts to live role workflows.
         </figcaption>
       </figure>
 
       <div className="tb__story">
         <Part id="tb-problem" title="The problem">
-          <p>The owner of TheBox Lounge knew they were losing money. They just couldn’t see where.</p>
-          <p>Some staff were taking transfers into their own accounts. Cash went missing somewhere between the table and the till. Nothing in the old setup could stop either, so nobody could prove anything.</p>
+          <p>Educational degree and professional certificate forgery causes major hiring disruptions and trust gaps. Traditional verification depends on manual checks or centralized university databases.</p>
+          <p>Centralized systems create a single point of failure: they are slow to query across institutions, prone to human error, and vulnerable to tampering or cyberattacks. Even existing blockchain prototypes often validate the certificate hash without validating whether the issuing institution itself is legitimate.</p>
         </Part>
 
-        <Part id="tb-three" title="Three businesses, one bill">
-          <p>Then it got harder. TheBox isn’t one business. It’s three under one roof: the bar, which is TheBox itself and the host; TILTS&amp;SIP, a cocktail brand; and a kitchen. Three owners, three bank accounts.</p>
-          <p>One guest at one table might order a Mojito from TILTS&amp;SIP, a beer from the bar and Goat Meat Asun from the kitchen, all on the same bill. Ask them to pay three times and you’ve spoiled their night. Put it all in one account and someone has to untangle it by hand at closing time. That’s exactly where money goes missing.</p>
-          <p className="tb__turn">So the guest pays once, and the money splits itself.</p>
+        <Part id="tb-proposed" title="One unified platform for certificates &amp; issuers">
+          <p>CertiChain combines Ethereum smart contracts, SHA-256 cryptographic hashing, RSA digital signatures, and a Bloom Filter into a single decentralized platform.</p>
+          <p className="tb__turn">Every verification checks both the document’s integrity and the issuer’s consensus approval—without exposing private student records on-chain.</p>
         </Part>
       </div>
 
@@ -92,16 +105,24 @@ export default function TheBox() {
 
       <div className="tb__story">
         <Reveal className="tb__part tb__part--cont">
-          <p>Every item on the menu carries a tag, like cocktails or kitchen, and every business owns its tags. When the guest taps Pay, the server reads each line on the bill, finds who owns it and adds up what each business is due. It takes off that business’s agreed commission for the host. Then it tells Paystack to send each share straight into the right bank account, all inside one checkout.</p>
-          <p>If friends split the bill, each person’s payment is shared out in the same proportions, so no business comes up short.</p>
-          <p className="tb__turn">The server decides, not the phone. A guest’s phone can be tampered with, so it never gets a say in who gets paid.</p>
+          <p>When an institution issues a certificate, its SHA-256 hash is signed and pushed to the Ethereum smart contract, and the Bloom Filter bit array is updated. When an employer verifies a certificate, the Bloom Filter checks membership in O(1) time—immediately rejecting invalid hashes before touching the chain.</p>
           <p className="tb__eng">
             <span className="label">For the engineers</span>
-            The phone only sends what was ordered. The server prices every line, works out each business’s share and commission, and opens the Paystack transaction with the split already attached.
+            Bloom Filter index: FN = (CH) mod TI across a 1 MB bit array (8,388,608 bits). Adding a certificate consumes 50,088 execution gas (~182-byte payload), achieving 100% accuracy in detecting tampered records with &lt;0.1% false positives.
           </p>
         </Reveal>
 
-        <Part id="tb-built" title="What I built">
+        <Part id="tb-roles" title="Four roles in the network">
+          <ul className="tb__list">
+            {ROLES.map(([lead, rest]) => (
+              <li key={lead}>
+                <b>{lead}</b> {rest}
+              </li>
+            ))}
+          </ul>
+        </Part>
+
+        <Part id="tb-built" title="What we engineered">
           <ul className="tb__list">
             {BUILT.map(([lead, rest]) => (
               <li key={lead}>
@@ -110,34 +131,51 @@ export default function TheBox() {
             ))}
           </ul>
         </Part>
-
-        <Part id="tb-beyond" title="Beyond the code">
-          <p>Building it was half the job. The owners don’t read code. The staff needed training. Guests needed to understand a menu with nobody standing there to explain it.</p>
-          <p className="tb__turn">So I made three videos myself.</p>
-          <p>I didn’t screen-record by hand. I wrote scripts that drove the real app through a full night of orders and filmed every screen as it happened. Then I built the edit in code as well: scene timing, captions, transitions, and the voiceover placed against the script I’d written. When a recorded line ran longer than its scene, the editor stretched the scene to fit.</p>
-        </Part>
       </div>
 
       <Reveal className="tb__pair">
         <figure>
-          <LiteVideo id="b2MnQMjcG54" title="The Promo: every feature of TheBox Lounge’s system in under two minutes" />
+          <img
+            src="/projects/certichain/architecture.jpg"
+            alt="CertiChain System Architecture showing Group of Institutes, Smart Contract, Public Blockchain, Connection Providers, and Bloom Filter"
+            loading="lazy"
+            decoding="async"
+            style={{ width: '100%', borderRadius: '6px', background: '#fff' }}
+          />
           <figcaption className="tb__cap">
-            <b>The Promo.</b> Every feature in under two minutes. Made for the staff, before their first shift.
+            <b>System Architecture.</b> Decentralized validator consortium, Ethereum smart contracts, Web3 connection providers, and Bloom Filter lookup.
           </figcaption>
         </figure>
         <figure>
-          <LiteVideo id="nsDvAtAYh20" title="The Lounge TV loop: how guests order at TheBox Lounge" />
+          <img
+            src="/projects/certichain/sequence.jpg"
+            alt="CertiChain Sequence Diagram across Certificate Issuer, Group of Institutes, Smart Contract, Student, and Verifier"
+            loading="lazy"
+            decoding="async"
+            style={{ width: '100%', borderRadius: '6px', background: '#fff' }}
+          />
           <figcaption className="tb__cap">
-            <b>The Lounge TV loop.</b> Plays on the lounge’s TV and teaches guests how to order, with a QR code they can scan from their seat.
+            <b>Sequence Flow.</b> End-to-end interaction from institution onboarding and voting to certificate issuance and employer verification.
           </figcaption>
         </figure>
       </Reveal>
-      <p className="tb__small">All filmed on the live system, using test data.</p>
 
       <div className="tb__story">
-        <Part id="tb-how" title="What this says about how I work">
-          <p>I start with where the money goes, not with the screens. The tags, the server doing the sums and the PIN on cash all came from asking one question: where could a naira slip away, and how do I close that gap?</p>
-          <p>And I don’t stop at the code. If the people using it can’t understand it, it isn’t finished. Sometimes that means a dashboard. Sometimes it means making the training video myself.</p>
+        <Part id="tb-usecase" title="Use case &amp; research foundation">
+          <p>Developed as our B.Tech AIML Capstone Project (Batch 2239S8: Erla Venkatesh, Yendluru Pavan, Kanteti Puneet Venkata Ranga Sainadh, and Bondikayala Muni Shankar, guided by Mr. A. Srinivasa Rao at PBR Visvodaya Institute of Technology &amp; Science, Kavali).</p>
+          <p>Grounded in the IEEE Access architecture for faster, integrated, and trusted certificate authentication, eliminating centralized bottlenecks while keeping gas costs minimal.</p>
+          <figure style={{ marginTop: '24px' }}>
+            <img
+              src="/projects/certichain/use-case.jpg"
+              alt="CertiChain CAS Use Case Diagram"
+              loading="lazy"
+              decoding="async"
+              style={{ width: '100%', maxWidth: '520px', borderRadius: '6px', background: '#fff' }}
+            />
+            <figcaption className="tb__cap">
+              <b>CAS Use Case Diagram.</b> Core actions across Group of Institutes, Certificate Issuer, Certificate Holder, and End-User / Verifier.
+            </figcaption>
+          </figure>
         </Part>
 
         <div className="tb__meta">
@@ -146,16 +184,16 @@ export default function TheBox() {
               <li key={t}>{t}</li>
             ))}
           </ul>
-          <a className="tb__yt" href={CHANNEL} target="_blank" rel="noreferrer">
-            More of my videos on YouTube <span aria-hidden="true">↗</span>
+          <a className="tb__yt" href={REPO} target="_blank" rel="noreferrer">
+            View CertiChain on GitHub <span aria-hidden="true">↗</span>
             <span className="sr-only"> (new tab)</span>
           </a>
         </div>
 
         <div className="tb__end">
-          <p>Got a business that’s losing money somewhere you can’t see?</p>
+          <p>Want to explore the code or discuss blockchain &amp; backend architecture?</p>
           <Link to="/work#contact" className="g-btn g-btn--solid">
-            Tell me about it <span aria-hidden="true">→</span>
+            Get in touch <span aria-hidden="true">→</span>
           </Link>
         </div>
       </div>

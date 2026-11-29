@@ -37,7 +37,7 @@ if (returning && isDoor(window.location.pathname)) {
 function resolve(path) {
   if (/^\/work\/?$/.test(path)) return <Home />
   if (/^\/studio\/?$/.test(path)) return <StudioPage />
-  if (/^\/studio\/thebox-lounge\/?$/.test(path)) return <TheBox />
+  if (/^\/studio\/(certichain|thebox-lounge)\/?$/.test(path)) return <TheBox />
   const match = path.match(/^\/work\/([\w-]+)\/?$/)
   const project = match && getProject(match[1])
   if (project) return <ProjectPage key={project.id} project={project} />

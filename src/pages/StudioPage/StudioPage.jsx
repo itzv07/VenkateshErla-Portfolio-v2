@@ -121,10 +121,10 @@ export default function StudioPage() {
       </p>
       <OnAir onOpen={openFilm} onReel={() => scrollToEl(suiteRef.current)} onKit={() => scrollToEl(kitRef.current)} />
 
-      {/* A case study: the system, plus the films I made so people would actually use it. */}
+      {/* Case study: CertiChain end-to-end architecture & demo video. */}
       <section className="tbx" aria-labelledby="tbx-title">
         <Link to={THEBOX.path} className="tbx__shot" tabIndex={-1} aria-hidden="true">
-          <img src={`https://i.ytimg.com/vi/${THEBOX.engine}/hqdefault.jpg`} alt="" loading="lazy" decoding="async" />
+          <img src="/projects/certichain/architecture.jpg" alt="" loading="lazy" decoding="async" />
           <span className="lite__play" />
         </Link>
         <div className="tbx__copy">
@@ -132,9 +132,9 @@ export default function StudioPage() {
           <h2 id="tbx-title" className="tbx__title">
             <Link to={THEBOX.path}>{THEBOX.headline}</Link>
           </h2>
-          <p className="tbx__hook">{THEBOX.hook} I built the system that fixed it, then made the films that taught people to use it.</p>
+          <p className="tbx__hook">{THEBOX.hook}</p>
           <Link to={THEBOX.path} className="g-btn g-btn--solid">
-            Read the story <span aria-hidden="true">→</span>
+            Read the case study <span aria-hidden="true">→</span>
           </Link>
         </div>
       </section>

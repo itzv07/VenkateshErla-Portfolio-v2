@@ -13,7 +13,7 @@ import './Skills.css'
 */
 const WORKS = [
   ...projects.map((p, i) => ({ id: p.id, short: pad(i + 1), name: p.title, uses: p.technologies })),
-  { id: 'thebox', short: 'TB', name: 'TheBox Lounge', uses: ['React', 'Node.js', 'Express', 'PostgreSQL', 'Paystack Split Payments', 'Puppeteer', 'Python', 'FFmpeg'] },
+  { id: 'certichain-cs', short: 'CC', name: 'CertiChain', uses: ['Java', 'Ethereum', 'Solidity', 'Web3.js', 'SHA-256', 'Bloom Filter', 'MySQL'] },
   { id: 'site', short: 'AK', name: 'This site', uses: ['React', 'Vite', 'GSAP', 'FFmpeg', 'Vercel'] },
 ]
 

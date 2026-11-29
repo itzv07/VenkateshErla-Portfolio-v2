@@ -29,7 +29,7 @@ export default function CommandPalette() {
         ['contact', 'Contact'],
       ].map(([id, label]) => ({ group: 'Go to', label, hint: `#${id}`, run: () => navigate(`/work#${id}`) })),
       { group: 'Go to', label: 'Studio: ads, flyers, edits & your launch kit', hint: '/studio', run: () => navigate('/studio') },
-      { group: 'Case studies', label: 'TheBox Lounge', hint: 'One bill, three businesses', run: () => navigate('/studio/thebox-lounge') },
+      { group: 'Case studies', label: 'CertiChain', hint: 'Blockchain certificate verification & Bloom Filter', run: () => navigate('/studio/certichain') },
       ...projects.map((p) => ({ group: 'Case studies', label: p.title, hint: p.category, run: () => navigate(`/work/${p.id}`) })),
       ...projects
         .filter((p) => p.liveUrl)

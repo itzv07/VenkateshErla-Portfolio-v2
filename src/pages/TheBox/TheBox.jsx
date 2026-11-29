@@ -80,7 +80,15 @@ export default function TheBox() {
             playsInline
             preload="metadata"
             style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block' }}
-          />
+          >
+            <track
+              kind="captions"
+              src="/projects/certichain/captions.vtt"
+              srcLang="en"
+              label="English"
+              default
+            />
+          </video>
         </div>
         <figcaption className="tb__cap">
           <b>CertiChain Complete Case Study.</b> Full end-to-end walkthrough of the Blockchain Certificate Authentication &amp; Issuer Validation System—from architecture and smart contracts to live role workflows.

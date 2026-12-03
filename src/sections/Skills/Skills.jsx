@@ -8,22 +8,22 @@ import './Skills.css'
 /*
   The skills laid out as the stack itself: six layers from the screen down to the server, each its own
   colour band. Every technology shows where it's actually used, from the projects' own data plus
-  TheBox Lounge and this site. Hover a project and everything it's built with lights up through the
-  layers; hover a technology and the projects using it light up.
+  the CertiChain case study and this site. Hover a project and everything it's built with lights up
+  through the layers; hover a technology and the projects using it light up.
 */
 const WORKS = [
   ...projects.map((p, i) => ({ id: p.id, short: pad(i + 1), name: p.title, uses: p.technologies })),
-  { id: 'certichain-cs', short: 'CC', name: 'CertiChain', uses: ['Java', 'Ethereum', 'Solidity', 'Web3.js', 'SHA-256', 'Bloom Filter', 'MySQL'] },
-  { id: 'site', short: 'AK', name: 'This site', uses: ['React', 'Vite', 'GSAP', 'FFmpeg', 'Vercel'] },
+  { id: 'certichain-cs', short: 'CC', name: 'CertiChain', uses: ['Java', 'Ethereum', 'Solidity', 'Web3j', 'SHA-256', 'Bloom Filters', 'MySQL'] },
+  { id: 'site', short: 'VE', name: 'This site', uses: ['React', 'Vite', 'GSAP', 'FFmpeg', 'Vercel'] },
 ]
 
 const LAYERS = [
-  { id: 'front', name: 'Frontend', line: 'What people touch', tech: ['React', 'Vite', 'GSAP'] },
-  { id: 'back', name: 'Backend', line: 'The rules, on the server', tech: ['Node.js', 'Express'] },
-  { id: 'data', name: 'Data', line: 'What has to be remembered', tech: ['PostgreSQL', 'Prisma'] },
-  { id: 'auth', name: 'Auth & integrations', line: 'Who you are, how you pay', tech: ['Google sign-in', 'Paystack Split Payments'] },
-  { id: 'product', name: 'Product & media', line: 'Showing it to the world', tech: ['Puppeteer', 'Python', 'FFmpeg'] },
-  { id: 'ship', name: 'Deploy', line: 'Live on a real URL', tech: ['Vercel', 'Render'] },
+  { id: 'front', name: 'Frontend', line: 'What people touch', tech: ['React', 'TypeScript', 'Flutter', 'Vite', 'GSAP'] },
+  { id: 'back', name: 'Backend & Platform', line: 'The rules, on the server', tech: ['Java', 'Spring Boot', 'ServiceNow', 'REST API'] },
+  { id: 'data', name: 'Data & Blockchain', line: 'What has to be remembered', tech: ['MySQL', 'Ethereum', 'Solidity', 'SHA-256', 'Bloom Filters'] },
+  { id: 'auth', name: 'AI & ML', line: 'Intelligence & automation', tech: ['Python', 'PyTorch', 'Generative AI', 'Google Gemini'] },
+  { id: 'product', name: 'Product & media', line: 'Showing it to the world', tech: ['HTML5', 'CSS3', 'JavaScript', 'FFmpeg'] },
+  { id: 'ship', name: 'Deploy & Tooling', line: 'Live on a real URL', tech: ['Vercel', 'Git', 'GitHub'] },
 ]
 const usedBy = (t) => WORKS.filter((w) => w.uses.includes(t))
 

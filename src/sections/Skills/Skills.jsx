@@ -18,10 +18,10 @@ const WORKS = [
 ]
 
 const LAYERS = [
-  { id: 'front', name: 'Frontend', line: 'What people touch', tech: ['React', 'TypeScript', 'Flutter', 'Vite', 'GSAP'] },
+  { id: 'front', name: 'Frontend', line: 'What people touch', tech: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'GSAP'] },
   { id: 'back', name: 'Backend & Platform', line: 'The rules, on the server', tech: ['Java', 'Spring Boot', 'ServiceNow', 'REST API'] },
   { id: 'data', name: 'Data & Blockchain', line: 'What has to be remembered', tech: ['MySQL', 'Ethereum', 'Solidity', 'SHA-256', 'Bloom Filters'] },
-  { id: 'auth', name: 'AI & ML', line: 'Intelligence & automation', tech: ['Python', 'PyTorch', 'Generative AI', 'Google Gemini'] },
+  { id: 'auth', name: 'AI & ML', line: 'Intelligence & automation', tech: ['Python', 'PyTorch', 'Scikit-Learn', 'SHAP', 'Generative AI', 'Google Gemini'] },
   { id: 'product', name: 'Product & media', line: 'Showing it to the world', tech: ['HTML5', 'CSS3', 'JavaScript', 'FFmpeg'] },
   { id: 'ship', name: 'Deploy & Tooling', line: 'Live on a real URL', tech: ['Vercel', 'Git', 'GitHub'] },
 ]

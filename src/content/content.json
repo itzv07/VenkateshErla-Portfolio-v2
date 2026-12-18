@@ -57,7 +57,7 @@
     },
     "hero": {
       "headline": "I design, build, and ship software.",
-      "sub": "An ATS resume matcher, an attendance platform, a blockchain certificate verifier, a mental health app, and an AI-powered portfolio — each built and pushed to GitHub."
+      "sub": "A telehealth platform, an AI disease predictor, an ATS resume matcher, a blockchain certificate verifier, a mental health sanctuary, and an AI-powered portfolio — each live and open-source on GitHub."
     },
     "story": {
       "projectId": "ats-resume-engine",
@@ -94,6 +94,306 @@
     "username": "itzv07"
   },
   "projects": [
+    {
+      "id": "healthlink",
+      "contribution": "Engineered the full-stack real-time telehealth platform with AI-powered symptom triage, video consultations, and digital prescriptions.",
+      "anatomy": [
+        {
+          "id": "interface",
+          "name": "The experience",
+          "text": "Care that travels with you: AI symptom triage, instant clinician booking, and live video consultations.",
+          "evidence": [
+            "Symptom Triage",
+            "Video Consults",
+            "Digital Rx"
+          ]
+        },
+        {
+          "id": "frontend",
+          "name": "Frontend",
+          "text": "Responsive React interface built for both patients and clinicians.",
+          "evidence": [
+            "React",
+            "JavaScript",
+            "Tailwind CSS"
+          ]
+        },
+        {
+          "id": "api",
+          "name": "API",
+          "text": "Real-time consultation signaling, triage routing, and prescription endpoints.",
+          "evidence": [
+            "REST API",
+            "WebRTC",
+            "AI Triage"
+          ]
+        },
+        {
+          "id": "data",
+          "name": "Data",
+          "text": "Patient session records, consultation history, and digital prescription state.",
+          "evidence": [
+            "PostgreSQL",
+            "Auth"
+          ]
+        },
+        {
+          "id": "hosting",
+          "name": "Hosting",
+          "text": "Deployed live on Vercel and open-source on GitHub.",
+          "evidence": [
+            "Vercel",
+            "GitHub"
+          ]
+        }
+      ],
+      "showcase": {
+        "headline": "Care that travels with you, everywhere.",
+        "text": "Built a real-time telehealth platform with AI-powered symptom triage, live video consultations, and digital prescriptions.",
+        "highlight": "AI symptom triage · Live video consultations"
+      },
+      "title": "HealthLink",
+      "url": "healthlink-five.vercel.app",
+      "liveUrl": "https://healthlink-five.vercel.app/",
+      "repoUrl": "https://github.com/itzv07/Healthlink",
+      "featured": true,
+      "lab": false,
+      "status": "live",
+      "category": "Healthcare & AI",
+      "year": 2026,
+      "role": "Full-stack & AI engineering",
+      "tagline": [
+        "Care that travels with you.",
+        "AI symptom triage.",
+        "Live video consultations."
+      ],
+      "headline": "Real-time telehealth with AI symptom triage and digital prescriptions.",
+      "description": "A full-stack real-time telehealth platform featuring AI-powered symptom triage, live video consultations, and streamlined patient-provider workflows.",
+      "why": "Patients wait too long for initial triage while clinicians juggle fragmented scheduling and prescription tools.",
+      "whatIBuilt": "An end-to-end telehealth web app combining AI symptom triage, video consultations, and digital prescriptions.",
+      "features": [
+        "AI-powered symptom triage before booking",
+        "Real-time patient-clinician video consultations",
+        "Digital prescription generation and history",
+        "Unified patient and clinician workflow dashboard"
+      ],
+      "technologies": [
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "REST API",
+        "Generative AI",
+        "Vercel"
+      ],
+      "dna": {
+        "product": "HealthTech / Telehealth",
+        "stack": "React / AI Triage / Vercel",
+        "focus": "Real-time Care / UX"
+      },
+      "theme": {
+        "accent": "#14b8a6",
+        "bg": "#0d1b1e",
+        "treatment": "editorial"
+      },
+      "embed": true,
+      "image": {
+        "src": "/projects/healthlink/cover.webp",
+        "alt": "HealthLink real-time telehealth platform.",
+        "width": 1440,
+        "height": 900
+      },
+      "gallery": [
+        {
+          "src": "/projects/healthlink/section-1.webp",
+          "caption": "Everything telehealth, refined.",
+          "alt": "HealthLink telehealth features.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/healthlink/section-2.webp",
+          "caption": "Built for clinicians. Designed for everyone.",
+          "alt": "HealthLink clinician workflow.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/healthlink/section-3.webp",
+          "caption": "Your first consultation is one click away.",
+          "alt": "HealthLink consultation booking.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/healthlink/mobile.webp",
+          "caption": "On a phone",
+          "alt": "HealthLink mobile view.",
+          "width": 780,
+          "height": 1688
+        }
+      ],
+      "problem": {
+        "search": "fast online doctor consultation with symptom triage",
+        "headline": "Care shouldn’t stall in waiting rooms.",
+        "visual": "search",
+        "fixed": "HealthLink triages symptoms with AI and connects patients to clinicians in one click."
+      },
+      "video": {
+        "mp4": "/projects/healthlink/trailer.mp4",
+        "mobile": "/projects/healthlink/trailer-mobile.mp4",
+        "phone": "/projects/healthlink/phone.mp4"
+      }
+    },
+    {
+      "id": "intelligent-disease-prediction",
+      "contribution": "Built the ML research prototype comparing 6 classical algorithms with leak-free splitting and interactive SHAP explainability.",
+      "anatomy": [
+        {
+          "id": "interface",
+          "name": "The experience",
+          "text": "Explore how classical machine learning classifies symptom patterns with transparent SHAP explanations.",
+          "evidence": [
+            "Symptom Input",
+            "Model Comparison",
+            "SHAP Plots"
+          ]
+        },
+        {
+          "id": "frontend",
+          "name": "Frontend",
+          "text": "Interactive research interface visualizing model metrics and feature attributions.",
+          "evidence": [
+            "React",
+            "TypeScript",
+            "Charts"
+          ]
+        },
+        {
+          "id": "api",
+          "name": "ML Pipeline",
+          "text": "Leak-free train/test splitting across 6 classical classification algorithms.",
+          "evidence": [
+            "Python",
+            "Scikit-Learn",
+            "SHAP"
+          ]
+        },
+        {
+          "id": "data",
+          "name": "Explainability",
+          "text": "Per-prediction SHAP feature importance showing why each symptom drives the risk score.",
+          "evidence": [
+            "SHAP Values",
+            "Feature Attribution"
+          ]
+        },
+        {
+          "id": "hosting",
+          "name": "Hosting",
+          "text": "Deployed live on Vercel and open-source on GitHub.",
+          "evidence": [
+            "Vercel",
+            "GitHub"
+          ]
+        }
+      ],
+      "showcase": {
+        "headline": "Explainable ML for symptom pattern classification.",
+        "text": "Benchmarked 6 classical machine learning algorithms with leak-free splitting and interactive SHAP explainability.",
+        "highlight": "6 classical ML models · SHAP explainability"
+      },
+      "title": "Disease Predictor",
+      "url": "intelligent-disease-prediction-syst.vercel.app",
+      "liveUrl": "https://intelligent-disease-prediction-syst.vercel.app/",
+      "repoUrl": "https://github.com/itzv07/intelligent-disease-prediction-system",
+      "featured": true,
+      "lab": false,
+      "status": "live",
+      "category": "AI / ML & Healthcare",
+      "year": 2026,
+      "role": "ML & full-stack engineering",
+      "tagline": [
+        "6 classical algorithms.",
+        "Leak-free splitting.",
+        "SHAP explainability."
+      ],
+      "headline": "Explore how classical machine learning classifies symptom patterns.",
+      "description": "An ML research prototype and predictive health assessment interface featuring leak-free data splitting, 6 benchmarked classical algorithms, and SHAP explainability.",
+      "why": "Black-box medical predictions can’t be trusted without transparent feature attribution.",
+      "whatIBuilt": "A leak-free ML symptom classification pipeline with 6 benchmarked models and interactive SHAP explanations.",
+      "features": [
+        "Leak-free train/test splitting pipeline",
+        "Side-by-side comparison of 6 classical ML algorithms",
+        "Interactive SHAP explainability for symptom attributions",
+        "Clean web interface for early risk screening"
+      ],
+      "technologies": [
+        "Python",
+        "Scikit-Learn",
+        "SHAP",
+        "React",
+        "TypeScript",
+        "Vercel"
+      ],
+      "dna": {
+        "product": "AI / ML Research",
+        "stack": "Python / Scikit-Learn / SHAP",
+        "focus": "Explainable AI / Diagnostics"
+      },
+      "theme": {
+        "accent": "#38bdf8",
+        "bg": "#0f172a",
+        "treatment": "directory"
+      },
+      "embed": true,
+      "image": {
+        "src": "/projects/intelligent-disease-prediction/cover.webp",
+        "alt": "Intelligent Disease Prediction System ML prototype.",
+        "width": 1440,
+        "height": 900
+      },
+      "gallery": [
+        {
+          "src": "/projects/intelligent-disease-prediction/section-1.webp",
+          "caption": "Leak-Free Splitting",
+          "alt": "Leak-free data splitting.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/intelligent-disease-prediction/section-2.webp",
+          "caption": "6 Classical Algorithms",
+          "alt": "6 classical ML algorithms comparison.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/intelligent-disease-prediction/section-3.webp",
+          "caption": "SHAP Explainability",
+          "alt": "SHAP explainability visualization.",
+          "width": 1440,
+          "height": 900
+        },
+        {
+          "src": "/projects/intelligent-disease-prediction/mobile.webp",
+          "caption": "On a phone",
+          "alt": "Intelligent Disease Prediction mobile view.",
+          "width": 780,
+          "height": 1688
+        }
+      ],
+      "problem": {
+        "search": "why did the ml model predict this disease",
+        "headline": "Black-box predictions aren’t enough in healthcare.",
+        "visual": "search",
+        "fixed": "SHAP explainability and leak-free benchmarking show the exact symptoms driving every prediction."
+      },
+      "video": {
+        "mp4": "/projects/intelligent-disease-prediction/trailer.mp4",
+        "mobile": "/projects/intelligent-disease-prediction/trailer-mobile.mp4",
+        "phone": "/projects/intelligent-disease-prediction/phone.mp4"
+      }
+    },
     {
       "id": "ats-resume-engine",
       "contribution": "Engineered the TypeScript & React interface, Java Spring Boot matching API, and semantic embedding pipeline.",
@@ -225,147 +525,6 @@
       }
     },
     {
-      "id": "attendx",
-      "contribution": "Designed and built the cross-platform Dart/Flutter attendance management platform for fast, reliable check-ins.",
-      "anatomy": [
-        {
-          "id": "interface",
-          "name": "The experience",
-          "text": "One-tap attendance marking, live session status, and clear percentage tracking.",
-          "evidence": [
-            "Quick Check-in",
-            "Live Stats",
-            "History"
-          ]
-        },
-        {
-          "id": "frontend",
-          "name": "Frontend",
-          "text": "Cross-platform Dart & Flutter UI built for speed on mobile and web.",
-          "evidence": [
-            "Dart",
-            "Flutter"
-          ]
-        },
-        {
-          "id": "api",
-          "name": "API",
-          "text": "Real-time attendance sync with duplicate-entry protection.",
-          "evidence": [
-            "REST API",
-            "State Sync"
-          ]
-        },
-        {
-          "id": "data",
-          "name": "Data",
-          "text": "Structured student, course, and session attendance records.",
-          "evidence": [
-            "Relational Store",
-            "Analytics"
-          ]
-        },
-        {
-          "id": "hosting",
-          "name": "Hosting",
-          "text": "Open-source repository on GitHub.",
-          "evidence": [
-            "GitHub"
-          ]
-        }
-      ],
-      "showcase": {
-        "headline": "Attendance tracking without spreadsheets or roll-call delays.",
-        "text": "A dedicated Attendance Management Platform engineered in Dart/Flutter for instant class check-ins, percentage alerts, and clean reporting.",
-        "highlight": "Cross-platform Dart/Flutter · Real-time tracking"
-      },
-      "title": "AttendX",
-      "url": "github.com/itzv07/AttendX",
-      "liveUrl": "https://github.com/itzv07/AttendX",
-      "repoUrl": "https://github.com/itzv07/AttendX",
-      "featured": true,
-      "lab": false,
-      "status": "live",
-      "category": "Mobile & Web Platform",
-      "year": 2026,
-      "role": "Cross-platform engineering",
-      "tagline": [
-        "Fast check-ins.",
-        "Zero paper sheets.",
-        "Built in Dart."
-      ],
-      "headline": "Attendance Management Platform built for speed.",
-      "description": "A cross-platform Attendance Management Platform built with Dart & Flutter for effortless session tracking, live attendance percentages, and instant summaries.",
-      "why": "Manual roll calls and scattered spreadsheets waste class time and introduce errors.",
-      "whatIBuilt": "A responsive Dart/Flutter attendance management app with real-time analytics.",
-      "features": [
-        "One-tap session attendance marking",
-        "Automated attendance percentage calculation & threshold alerts",
-        "Clean student and subject-wise history logs",
-        "Cross-platform Dart/Flutter codebase"
-      ],
-      "technologies": [
-        "Dart",
-        "Flutter",
-        "REST API",
-        "Git",
-        "GitHub"
-      ],
-      "dna": {
-        "product": "EdTech / Productivity",
-        "stack": "Dart / Flutter",
-        "focus": "Speed / Mobile UX / Reliability"
-      },
-      "theme": {
-        "accent": "#10b981",
-        "bg": "#071310",
-        "treatment": "terminal"
-      },
-      "embed": false,
-      "image": {
-        "src": "/projects/attendx/cover.svg",
-        "alt": "AttendX attendance management dashboard.",
-        "width": 1440,
-        "height": 900
-      },
-      "gallery": [
-        {
-          "src": "/projects/attendx/section-1.svg",
-          "caption": "Session Check-in",
-          "alt": "AttendX check-in view.",
-          "width": 1440,
-          "height": 900
-        },
-        {
-          "src": "/projects/attendx/section-2.svg",
-          "caption": "Attendance Analytics",
-          "alt": "AttendX percentage analytics.",
-          "width": 1440,
-          "height": 900
-        },
-        {
-          "src": "/projects/attendx/section-3.svg",
-          "caption": "Subject Logs",
-          "alt": "AttendX subject history.",
-          "width": 1440,
-          "height": 900
-        },
-        {
-          "src": "/projects/attendx/mobile.svg",
-          "caption": "On a phone",
-          "alt": "AttendX mobile view.",
-          "width": 430,
-          "height": 880
-        }
-      ],
-      "problem": {
-        "search": "attendance percentage calculator spreadsheet",
-        "headline": "Manual roll calls waste time.",
-        "visual": "scroll",
-        "fixed": "AttendX tracks every session in one tap and keeps live attendance percentages up to date."
-      }
-    },
-    {
       "id": "certichain",
       "contribution": "Architected the Ethereum smart contracts, Java Web3j integration layer, SHA-256 hashing, and Bloom Filter search optimization.",
       "anatomy": [
@@ -425,8 +584,8 @@
         "highlight": "65% lower latency · Immutable SHA-256 verification"
       },
       "title": "CertiChain",
-      "url": "github.com/itzv07/CertiChain",
-      "liveUrl": "https://github.com/itzv07/CertiChain",
+      "url": "certichain-h6rk.onrender.com",
+      "liveUrl": "https://certichain-h6rk.onrender.com/",
       "repoUrl": "https://github.com/itzv07/CertiChain",
       "featured": true,
       "lab": false,
@@ -468,41 +627,41 @@
         "bg": "#110d1f",
         "treatment": "editorial"
       },
-      "embed": false,
+      "embed": true,
       "image": {
-        "src": "/projects/certichain/cover.svg",
-        "alt": "CertiChain blockchain certificate verification interface.",
+        "src": "/projects/certichain/cover.webp",
+        "alt": "CertiChain live blockchain certificate verification app.",
         "width": 1440,
         "height": 900
       },
       "gallery": [
         {
-          "src": "/projects/certichain/section-1.svg",
+          "src": "/projects/certichain/section-1.webp",
           "caption": "Smart Contract Issuance",
           "alt": "CertiChain issuance flow.",
           "width": 1440,
           "height": 900
         },
         {
-          "src": "/projects/certichain/section-2.svg",
+          "src": "/projects/certichain/section-2.webp",
           "caption": "Bloom Filter Lookup",
           "alt": "CertiChain fast verification.",
           "width": 1440,
           "height": 900
         },
         {
-          "src": "/projects/certichain/section-3.svg",
+          "src": "/projects/certichain/section-3.webp",
           "caption": "SHA-256 Audit",
           "alt": "CertiChain cryptographic proof.",
           "width": 1440,
           "height": 900
         },
         {
-          "src": "/projects/certichain/mobile.svg",
+          "src": "/projects/certichain/mobile.webp",
           "caption": "On a phone",
           "alt": "CertiChain mobile verification.",
-          "width": 430,
-          "height": 880
+          "width": 780,
+          "height": 1688
         }
       ],
       "problem": {
@@ -510,6 +669,11 @@
         "headline": "Manual credential checks take weeks.",
         "visual": "search",
         "fixed": "CertiChain verifies SHA-256 certificate hashes against Ethereum in milliseconds."
+      },
+      "video": {
+        "mp4": "/projects/certichain/trailer.mp4",
+        "mobile": "/projects/certichain/trailer-mobile.mp4",
+        "phone": "/projects/certichain/phone.mp4"
       }
     },
     {
@@ -567,9 +731,9 @@
         "text": "Designed and built a clean, empathetic web application focused on mental health awareness, daily check-ins, and accessible self-care resources.",
         "highlight": "Accessible design · Privacy-first wellness tools"
       },
-      "title": "Mental_Health",
-      "url": "github.com/itzv07/Mental_Health",
-      "liveUrl": "https://github.com/itzv07/Mental_Health",
+      "title": "Mental Health",
+      "url": "itzv07.github.io/Mental_Health",
+      "liveUrl": "https://itzv07.github.io/Mental_Health/",
       "repoUrl": "https://github.com/itzv07/Mental_Health",
       "featured": true,
       "lab": false,
@@ -582,7 +746,7 @@
         "Accessible care.",
         "Built for clarity."
       ],
-      "headline": "A calm, accessible web platform for mental wellness.",
+      "headline": "SereneMind — A quiet archive to breathe & rest.",
       "description": "An accessible web application designed to support mental health awareness, guided self-care exercises, and distraction-free daily mood check-ins.",
       "why": "Mental health resources online are often cluttered, slow, or overwhelming.",
       "whatIBuilt": "A fast, calm, responsive web interface for wellness check-ins and support.",
@@ -608,41 +772,27 @@
         "bg": "#09151d",
         "treatment": "poster"
       },
-      "embed": false,
+      "embed": true,
       "image": {
-        "src": "/projects/mental-health/cover.svg",
-        "alt": "Mental_Health wellness web app.",
+        "src": "/projects/mental-health/cover.webp",
+        "alt": "SereneMind — Editorial Sanctuary live web app.",
         "width": 1440,
         "height": 900
       },
       "gallery": [
         {
-          "src": "/projects/mental-health/section-1.svg",
-          "caption": "Daily Check-in",
-          "alt": "Mental_Health check-in.",
+          "src": "/projects/mental-health/section-1.webp",
+          "caption": "All Sessions",
+          "alt": "SereneMind guided sessions.",
           "width": 1440,
           "height": 900
         },
         {
-          "src": "/projects/mental-health/section-2.svg",
-          "caption": "Guided Resources",
-          "alt": "Mental_Health resources.",
-          "width": 1440,
-          "height": 900
-        },
-        {
-          "src": "/projects/mental-health/section-3.svg",
-          "caption": "Support Directory",
-          "alt": "Mental_Health support.",
-          "width": 1440,
-          "height": 900
-        },
-        {
-          "src": "/projects/mental-health/mobile.svg",
+          "src": "/projects/mental-health/mobile.webp",
           "caption": "On a phone",
-          "alt": "Mental_Health mobile view.",
-          "width": 430,
-          "height": 880
+          "alt": "SereneMind mobile view.",
+          "width": 780,
+          "height": 1688
         }
       ],
       "problem": {
@@ -650,6 +800,11 @@
         "headline": "Wellness sites shouldn’t feel noisy.",
         "visual": "dms",
         "fixed": "A calm, fast-loading web space focused on clarity and daily check-ins."
+      },
+      "video": {
+        "mp4": "/projects/mental-health/trailer.mp4",
+        "mobile": "/projects/mental-health/trailer-mobile.mp4",
+        "phone": "/projects/mental-health/phone.mp4"
       }
     },
     {
